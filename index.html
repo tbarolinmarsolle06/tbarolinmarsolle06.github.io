@@ -216,6 +216,12 @@
   .more-body h4:first-child{margin-top:0;}
   .more-body p{margin:0 0 4px;}
 
+
+  /* ---------- Projets ---------- */
+  .proj-meta{font-family:var(--font-mono);font-size:12.5px;color:var(--muted);margin:0 0 14px;}
+  .proj-tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;}
+  .proj-tags .trait{font-family:var(--font-mono);font-size:12px;padding:4px 11px;}
+
   /* ---------- Skills rack ---------- */
   .rack{
     background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);
@@ -331,6 +337,7 @@
     <nav class="links">
       <a href="#apropos">À propos</a>
       <a href="#experience">Expérience</a>
+      <a href="#projets">Projets</a>
       <a href="#outils">Outils</a>
       <a href="#formation">Formation</a>
       <a href="#contact">Contact</a>
@@ -484,6 +491,43 @@
         </div>
       </div>
 
+    </div>
+  </section>
+
+  <section class="wrap" id="projets">
+    <div class="kicker">projets --scolaires</div>
+    <h2>Projets</h2>
+    <div class="tcard">
+      <h3>Neurolink — architecture web virtualisée</h3>
+      <div class="org">Projet de groupe · BTS SIO SISR, 2ᵉ année</div>
+      <p class="proj-meta" style="margin-top:10px;">Dépôt de groupe : 2026-NEUROLINK-WEB-GR9</p>
+      <div class="proj-tags">
+        <span class="trait">Proxmox</span>
+        <span class="trait">pfSense</span>
+        <span class="trait">VLAN</span>
+        <span class="trait">DMZ</span>
+        <span class="trait">WAF</span>
+        <span class="trait">MariaDB</span>
+        <span class="trait">Debian</span>
+        <span class="trait">Git</span>
+      </div>
+      <ul>
+        <li><strong>Infrastructure</strong> — mise en place d'une architecture web sur l'hyperviseur Proxmox, avec serveur web, serveur applicatif Java et base de données MariaDB.</li>
+        <li><strong>Réseau et sécurité</strong> — segmentation en trois VLAN (DMZ, LAN applicatif, base de données) derrière un pare-feu pfSense, règles de filtrage par zone et redirection HTTPS vers la DMZ.</li>
+        <li><strong>Protection</strong> — déploiement d'un WAF en DMZ devant le serveur web.</li>
+        <li><strong>Travail en équipe</strong> — travail en groupe sur dépôt Git, documentation de la procédure et accès créés pour les camarades de l'option SLAM.</li>
+      </ul>
+      <details class="more">
+        <summary>En savoir plus</summary>
+        <div class="more-body">
+          <h4>Contexte</h4>
+          <p>Projet de seconde année de BTS SIO réalisé en groupe : chaque élève dispose de son propre serveur physique sous Proxmox, et un camarade assure la sauvegarde du serveur d'un autre (sauvegarde croisée).</p>
+          <h4>Ce que j'y ai fait</h4>
+          <p>Création des machines virtuelles à partir d'un modèle Debian (pfSense, serveur web en DMZ, base MariaDB, serveur Java), conteneur MariaDB, configuration du pare-feu pfSense (WAN en DHCP, règles par zone, redirection HTTPS vers la DMZ), création du WAF en DMZ, puis rédaction de la procédure détaillée rendue sur le dépôt du groupe.</p>
+          <h4>Ce que je retiens</h4>
+          <p>Conception d'une architecture cloisonnée, configuration d'un pare-feu et de VLAN, et documentation d'une procédure reproductible par les autres membres du groupe.</p>
+        </div>
+      </details>
     </div>
   </section>
 
